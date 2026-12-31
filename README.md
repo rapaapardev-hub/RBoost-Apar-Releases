@@ -16,7 +16,7 @@ Just a tool for Android screen mirroring. Use your PC keyboard and mouse in comp
 
 1. Extract the ZIP. Run `RBoost-Apar-1.5.6-Beta2.exe` and choose a writable folder. Allow the official scrcpy download. Setup checks its SHA-256. See the included guide for offline setup.
 2. Open the new folder and launch `RBoost-Apar.exe`. Enable USB debugging on Android. Connect a USB data cable and authorize only your trusted PC.
-3. Click **Detecter** → **USB 1440 - 5M - 30 FPS** → **Charger**. This profile mirrors the screen without audio or PC control. For keyboard and mouse, choose **UHID** under **Controle** after loading. Check your game's rules.
+3. Click **Detecter**, choose a profile, then click **Charger**. I use **USB 1440 - 5M - 30 FPS** with my Samsung Galaxy A36 5G and a big-screen TV. On other Android phones, try it as a starting point and adjust the settings for your device. This profile mirrors the screen without audio or PC control. For keyboard and mouse, choose **UHID** under **Controle** after loading. Check your game's rules.
 4. Click **DEMARRER SCRCPY**. When finished, click **ARRETER**, unplug and disable USB debugging.
 
 ### Français · Démarrage rapide
@@ -25,7 +25,7 @@ Affiche ton téléphone Android sur grand écran. Utilise le clavier et la souri
 
 1. Extrais le ZIP. Lance `RBoost-Apar-1.5.6-Beta2.exe` et choisis un dossier où tu peux écrire. Accepte le téléchargement officiel de scrcpy. L’installateur vérifie son empreinte SHA-256. Le guide inclus explique aussi l’installation hors ligne.
 2. Ouvre le nouveau dossier et lance `RBoost-Apar.exe`. Active le débogage USB sur Android. Branche un câble de données et autorise uniquement ton PC de confiance.
-3. Clique sur **Detecter** → **USB 1440 - 5M - 30 FPS** → **Charger**. C’est mon réglage préféré sur Galaxy A36 5G avec ma télé grand écran. Affichage seul, sans son. Pour le clavier et la souris, choisis **UHID** dans **Controle** après le chargement. Vérifie les règles du jeu.
+3. Clique sur **Detecter**, choisis un profil, puis clique sur **Charger**. Avec mon Samsung Galaxy A36 5G et ma télé grand écran, je préfère **USB 1440 - 5M - 30 FPS**. Sur un autre téléphone Android, tu peux partir de cet exemple et adapter les réglages à ton appareil. Ce profil affiche l’écran sans son ni contrôle depuis le PC. Pour le clavier et la souris, choisis **UHID** dans **Controle** après le chargement. Vérifie les règles du jeu.
 4. Clique sur **DEMARRER SCRCPY**. Quand tu as fini, clique sur **ARRETER**, débranche et désactive le débogage USB.
 
 ### Verification / Vérification
