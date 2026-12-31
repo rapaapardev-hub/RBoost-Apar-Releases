@@ -2,13 +2,13 @@
 
 Just a tool for Android screen mirroring. Use your PC keyboard and mouse in compatible apps.
 
-**[Download / Télécharger · Windows x64 · 1.5.6 Beta 2 · ZIP ≈ 97 kB](https://github.com/rapaapardev-hub/RBoost-Apar-Releases/releases/download/v1.5.6-beta.2/RBoost-Apar-1.5.6-Beta2-Win64.zip)**
+**[Download / Télécharger · Windows x64 · 1.5.6 Beta 2 · ZIP ≈ 98 kB](https://github.com/rapaapardev-hub/RBoost-Apar-Releases/releases/download/v1.5.6-beta.2/RBoost-Apar-1.5.6-Beta2-Win64.zip)**
 
 [Release notes / Notes de version](https://github.com/rapaapardev-hub/RBoost-Apar-Releases/releases/tag/v1.5.6-beta.2) · [scrcpy 5.0.1](https://github.com/Genymobile/scrcpy/releases/tag/v5.0.1)
 
 | Download / Téléchargement | Size / Taille |
 | --- | ---: |
-| RBoost Apar + MINI-GUIDE.txt + SHA256.txt | 97 432 octets |
+| RBoost Apar + MINI-GUIDE.txt + SHA256.txt | 97 709 octets |
 | scrcpy · first setup / première installation | 11,26 Mo |
 | **Total** | **≈ 11,36 Mo** |
 
@@ -36,7 +36,7 @@ Keep security protection on. No admin rights needed. / Garde les protections act
 ZIP · SHA-256
 
 ```text
-C5CD1E144AA3793664D304D5AE21D38C48524BAA7E54421733ACE16215C05198
+FD2D137884A3AC7CAEE952CF08FFE91E7E3F04A5464856F573ADB905CEA5A2E4
 ```
 
 Share only the original ZIP. Used folders can contain device IDs, IP addresses and logs.  
